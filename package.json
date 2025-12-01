@@ -1,5 +1,5 @@
 {
-  "name": "external-widget-integration",
+  "name": "lifi-imtoken",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,9 +10,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@bigmi/react": "^0.6.3",
     "@lifi/widget": "3.29.1",
+    "@mysten/dapp-kit": "^0.19.9",
+    "@solana/wallet-adapter-react": "^0.15.39",
+    "@tanstack/react-query": "^5.90.11",
+    "@wagmi/connectors": "^6.2.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "wagmi": "^2.19.5"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",

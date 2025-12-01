@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light dark;
+  font-family: "DM Sans", Inter, system-ui, Helvetica, Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: auto
+}
+
+:root.light {
+  background-color: #f3ebff;
+  color: #121212;
+}
+
+:root.dark {
+  background-color: #121212;
+  color: #f4f4f4;
+}
+
+body {
+  margin: 50px 16px;
+}
+
+body.light {
+  background-color: #f3ebff;
+  color: #121212;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #f4f4f4;
+}
+
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
